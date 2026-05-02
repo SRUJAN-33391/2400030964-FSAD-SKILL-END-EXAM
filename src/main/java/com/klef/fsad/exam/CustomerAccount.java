@@ -1,6 +1,6 @@
 package com.klef.fsad.exam;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.Date;
 
 @Entity
@@ -26,6 +26,19 @@ public class CustomerAccount {
     
     @Column(name = "balance")
     private Double balance;
+
+    // Default Constructor
+    public CustomerAccount() {
+    }
+
+    // Parameterized Constructor
+    public CustomerAccount(String name, String description, Date date, String status, Double balance) {
+        this.name = name;
+        this.description = description;
+        this.date = date;
+        this.status = status;
+        this.balance = balance;
+    }
 
     // Getters and Setters
 
